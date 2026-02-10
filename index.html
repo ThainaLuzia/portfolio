@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Michroma&display=swap"
+    rel="stylesheet"
+  />
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio</title>
+  </head>
+
+  <body>
+    <nav>
+      <a href="#sobre-mim">Sobre mim</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#linguagens">Linguagens</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <div id="coupon">
+      <img src="CUPOM.png" alt="coupon" />
+    </div>
+
+    <div class="container" id="sobre-mim">
+      <div class="title-container">
+        <img src="divisao.svg" alt="divisao" />
+        <h1 class="aboute">Sobre mim!</h1>
+        <img src="divisao.svg" alt="divisao" />
+      </div>
+
+      <div id="textbox">
+        <div class="text">
+          <p>OLA EU SOU A THAINA</p>
+          <p>Eu sou desenvolvedora web e game dev</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-container" id="linguagens">
+      <div class="skill-title">
+        <h1>Linguagens</h1>
+      </div>
+
+      <div class="skill-bar" id="skills-rotate">
+        <div class="skill-box">html</div>
+        <div class="skill-box">css</div>
+        <div class="skill-box">js</div>
+        <div class="skill-box">Node.js</div>
+        <div class="skill-box">Figma</div>
+        <div class="skill-box">js</div>
+        <div class="skill-box">GDscript</div>
+        <div class="skill-box">N8N</div> 
+        <div class="skill-box">My SQL</div>
+        <div class="skill-box">GIT/GIThub</div>
+        <div class="skill-box">Retool</div>
+        <div class="skill-box">Node.js</div>
+
+        <div class="skill-box">html</div>
+        <div class="skill-box">css</div>
+        <div class="skill-box">js</div>
+        <div class="skill-box">Node.js</div>
+        <div class="skill-box">Figma</div>
+        <div class="skill-box">js</div>
+        <div class="skill-box">GDscript</div>
+        <div class="skill-box">N8N</div> 
+        <div class="skill-box">My SQL</div>
+        <div class="skill-box">GIT/GIThub</div>
+        <div class="skill-box">Retool</div>
+        <div class="skill-box">Node.js</div>
+
+      </div>
+    </div>
+
+    <div class="container" id="projetos">
+      <div class="title-container">
+        <img src="divisao.svg" alt="divisao" />
+        <h1 class="aboute">Projetos</h1>
+        <img src="divisao.svg" alt="divisao" />
+      </div>
+      <div class="card-container">
+        <div class="card">
+          <div class="img-card" id="img-card_aula"></div>
+          <div class="text-card">
+            <h5 class="card-title">Aula</h5>
+            <p>
+              No início da minha graduação, ministrei uma aula sobre gestão de projetos e versionamento de código, compartilhando conhecimentos essenciais para a organização, controle e desenvolvimento eficiente de softwares.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img-card" id="img-card_jogo"></div>
+          <div class="text-card">
+            <h5 class="card-title">Jogos</h5>
+            <p>Fui a programadora de “Eresia”, um jogo desenvolvido com finalidade acadêmica.
+              Durante o projeto, apliquei meus conhecimentos em lógica de programação para tornar a experiência do jogo dinâmica e fluida.
+              Além disso, tive a oportunidade de explorar uma linguagem totalmente nova para mim, o GDScript, ampliando minhas habilidades e conhecimentos na área de desenvolvimento de jogos.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img-card"></div>
+          <div class="text-card">
+            <h5 class="card-title">UX/UI</h5>
+            <p>Além de me especializar em UX/UI, também desenvolvi habilidades na criação de interfaces, focando em proporcionar uma experiência do usuário intuitiva, envolvente e agradável.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="linha"/>
+
+    <div class="contact-container">
+
+      <div class="contact-text-container">
+        <h1 class="contact-title">Contato</h1>
+        <p class="contact-text">Gostou do que viu? Tem alguma sugestão ou ideia para compartilhar? É só preencher o formulário abaixo e me enviar sua mensagem!</p>
+      </div>
+
+      <div class="form-container">
+
+       <form id="contato">
+  <label for="nome">Nome:</label><br>
+  <input type="text" id="nome" name="nome" required><br><br>
+
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" name="email" required><br><br>
+
+  <label for="mensagem">Mensagem:</label><br>
+  <textarea id="mensagem" name="mensagem" rows="4" required></textarea><br><br>
+
+  <button type="submit">Enviar</button>
+    </form>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="js/script.js"></script> <!-- JS externo -->
+
+      </div>
+
+     <p class="contact-text-container">Se quiser, também pode dar uma olhada em outros projetos que publico no meu GitHub. Obrigado pela visita</p>
+
+     <a href="https://github.com/ThainaLuzia" target="_blank" rel="noopener" class="github-link">
+     Meu GitHub
+</a>
+
+     </div>
+
+    </div>
+  </body>
+</html>
